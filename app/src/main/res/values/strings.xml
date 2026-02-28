@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AppKyUc</string>
+    <string name="dang_nhap">ĐĂNG NHẬP</string>
+    <string name="nhap_email">Nhập Email</string>
+    <string name="nhap_mk">Nhập Mật Khẩu</string>
+    <string name="dang_nhapp">Đăng Nhập</string>
+    <string name="qua_dang_ky">Chưa có tài khoản? Vui lòng đăng ký</string>
+    <string name="nhap_lai">Nhập Lại Mật Khẩu</string>
+    <string name="dang_ky">Đăng Ký</string>
+    <string name="back_login">Quay lại Đăng nhập</string>
+    <string name="Dang_ky">ĐĂNG KÝ</string>
+</resources>
